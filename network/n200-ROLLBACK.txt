@@ -1,0 +1,5 @@
+Rollback audited changes:
+cp -p /root/gpt-sip-audit-20261216-225615/firewall /etc/config/firewall
+cp -p /root/gpt-sip-audit-20261216-225615/sysupgrade.conf /etc/sysupgrade.conf
+cp -p /root/gpt-sip-audit-20261216-225615/91-gpt-sip-mtu.nft.disabled /etc/nftables.d/91-gpt-sip-mtu.nft
+/etc/init.d/firewall reload

@@ -1,0 +1,1 @@
+iifname "br-lan" ip saddr 192.168.100.0/24 ip daddr ${SIP_RELAY_LAN_IP} udp dport 5060 ip length > 1280 ip frag-off 0x4000 counter ip frag-off set 0x0 comment "GPT-SIP-MTU"

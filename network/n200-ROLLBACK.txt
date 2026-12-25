@@ -1,0 +1,5 @@
+Rollback audited changes:
+cp -p /root/sip-service-audit-YYYYMMDD-225615/firewall /etc/config/firewall
+cp -p /root/sip-service-audit-YYYYMMDD-225615/sysupgrade.conf /etc/sysupgrade.conf
+cp -p /root/sip-service-audit-YYYYMMDD-225615/91-sip-service-mtu.nft.disabled /etc/nftables.d/91-sip-service-mtu.nft
+/etc/init.d/firewall reload

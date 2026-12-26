@@ -70,7 +70,9 @@ flowchart TD
 - SIP 客户端，以及与所选拓扑匹配的路由、DNS 和 Tailscale 连通性。
 - 对目标环境有效的备份、服务路径、音频设备编号及凭据。
 
-参考容器环境使用 Asterisk 20.6 ARM64。网关二进制通过 `v1.0.0` Release 提供，使用时需核对目标环境兼容性。Asterisk 容器镜像和独立 call-panel 应用需另行准备。[查看发布附件](https://github.com/halyfuAWA/u30-sip-stack/releases/tag/v1.0.0)
+参考容器环境使用 Asterisk 20.6 ARM64。网关二进制通过 `v1.0.0` Release 提供，使用时需核对目标环境兼容性。Asterisk 容器镜像和独立 call-panel 应用需另行准备。[查看网关发布附件](https://github.com/halyfuAWA/u30-sip-stack/releases/tag/v1.0.0)
+
+U30 Pro 的 Linux `6.12.94-u30pro-p1` Clang 18 音频构建提供内核 Image、64 MiB boot 镜像、326 个配套模块、内核配置及 SHA-256 校验文件。历史实机验证覆盖启动、音频声卡、Wi-Fi 与 CPU 调频，适用环境及版本要求见发布说明。[查看音频内核发布](https://github.com/halyfuAWA/u30-sip-stack/releases/tag/kernel-6.12.94-u30pro-p1-clang18-audio-20261215)
 
 ### 环境参数
 
